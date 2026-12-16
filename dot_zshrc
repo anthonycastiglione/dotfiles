@@ -50,3 +50,4 @@ export GPG_TTY=$TTY
 if [[ "$(uname -s)" != "Darwin" ]]; then
   [[ -f /etc/profile ]] && emulate sh -c 'source /etc/profile'
 fi
+export LESS="--mouse --wheel-lines=3"
